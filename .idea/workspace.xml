@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9974a29c-d46d-4488-b725-ba105dbfe43f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/seed_data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/seed_data.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/config/CorsConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/config/CorsConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/config/DataLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/config/DataLoader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/ChuyenXeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/ChuyenXeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/DanhGiaController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/DanhGiaController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/KhachHangController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/KhachHangController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/LichTrinhController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/LichTrinhController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/NhaXeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/NhaXeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/TaiXeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/TaiXeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/TuyenXeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/TuyenXeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/VeXeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/VeXeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/XeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/controller/XeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/request/ChuyenXeRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/request/ChuyenXeRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/request/RegisterRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/request/RegisterRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/request/XeRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/request/XeRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/response/ApiResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/dto/response/ApiResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/entity/ChuyenXe.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/entity/ChuyenXe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/entity/KhachHang.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/entity/KhachHang.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/entity/Xe.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/entity/Xe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/exception/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/model/ChuyenXe.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/model/ChuyenXe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/model/KhachHang.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/model/KhachHang.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/AuthService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/ChuyenXeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/ChuyenXeService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/VeXeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/VeXeService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/XeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ptit/busmanagement/service/XeService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/css/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/css/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/js/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/js/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/BusManagementApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/BusManagementApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/config/CorsConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/config/CorsConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/config/DataLoader.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/config/DataLoader.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/AuthController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/AuthController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/ChuyenXeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/ChuyenXeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/DanhGiaController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/DanhGiaController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/KhachHangController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/KhachHangController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/LichTrinhController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/LichTrinhController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/NhaXeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/NhaXeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/TaiXeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/TaiXeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/ThongKeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/ThongKeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/TuyenXeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/TuyenXeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/VeXeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/VeXeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/XeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/controller/XeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/ChuyenXeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/ChuyenXeRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/DanhGiaRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/DanhGiaRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/DatVeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/DatVeRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/LoginRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/LoginRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/NhaXeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/NhaXeRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/RegisterRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/RegisterRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/TaiXeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/TaiXeRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/TaiXeTrangThaiRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/TaiXeTrangThaiRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/TuyenXeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/TuyenXeRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/XeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/XeRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/XeTrangThaiRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/request/XeTrangThaiRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ApiResponse$ApiResponseBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ApiResponse$ApiResponseBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ApiResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ApiResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/SoDoGheResponse$SoDoGheResponseBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/SoDoGheResponse$SoDoGheResponseBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/SoDoGheResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/SoDoGheResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ThongKeBenXeResponse$ThongKeBenXeResponseBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ThongKeBenXeResponse$ThongKeBenXeResponseBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ThongKeBenXeResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/dto/response/ThongKeBenXeResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/ChuyenXe$ChuyenXeBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/ChuyenXe$ChuyenXeBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/ChuyenXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/ChuyenXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/DanhGia$DanhGiaBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/DanhGia$DanhGiaBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/DanhGia.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/DanhGia.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/KhachHang$KhachHangBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/KhachHang$KhachHangBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/KhachHang.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/KhachHang.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/LichTrinh$LichTrinhBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/LichTrinh$LichTrinhBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/LichTrinh.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/LichTrinh.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/NhaXe$NhaXeBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/NhaXe$NhaXeBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/NhaXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/NhaXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TaiXe$TaiXeBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TaiXe$TaiXeBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TaiXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TaiXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiChuyenXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiChuyenXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiTaiXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiTaiXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiVe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiVe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TrangThaiXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TuyenXe$TuyenXeBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TuyenXe$TuyenXeBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TuyenXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/TuyenXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/User$UserBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/User$UserBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/User.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/VeXe$VeXeBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/VeXe$VeXeBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/VeXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/VeXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/Xe$XeBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/Xe$XeBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/Xe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/entity/Xe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/AppException.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/AppException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/ConflictException.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/ConflictException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/GlobalExceptionHandler.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/GlobalExceptionHandler.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/NotFoundException.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/NotFoundException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/ValidationException.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/exception/ValidationException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/ChuyenXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/ChuyenXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/DanhGia.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/DanhGia.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/KhachHang.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/KhachHang.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/LichTrinh.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/LichTrinh.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/NhaXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/NhaXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/TaiXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/TaiXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/User.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/Xe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/model/Xe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/ChuyenXeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/ChuyenXeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/DanhGiaRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/DanhGiaRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/KhachHangRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/KhachHangRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/LichTrinhRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/LichTrinhRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/NhaXeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/NhaXeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/TaiXeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/TaiXeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/TuyenXeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/TuyenXeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/UserRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/UserRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/VeXeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/VeXeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/XeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/repository/XeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/AuthService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/AuthService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/ChuyenXeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/ChuyenXeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/DanhGiaService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/DanhGiaService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/NhaXeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/NhaXeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/QuanLyChuyenXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/QuanLyChuyenXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/QuanLyXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/QuanLyXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/TaiXeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/TaiXeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/ThongKeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/ThongKeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/TimKiemChuyenXe.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/TimKiemChuyenXe.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/TuyenXeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/TuyenXeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/VeXeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/VeXeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/XeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/ptit/busmanagement/service/XeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/static/css/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/static/css/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/static/js/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/static/js/app.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LW4ThlBh0lLjekHj6kGpNydACg" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.bus-management-system [clean].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.BusManagementApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.Main.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/BusManagement-System&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="BusManagement-System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="bus-management-system" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.ptit.busmanagement.Main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ptit.busmanagement.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9974a29c-d46d-4488-b725-ba105dbfe43f" name="Changes" comment="" />
+      <created>1793556499516</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793556499516</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
