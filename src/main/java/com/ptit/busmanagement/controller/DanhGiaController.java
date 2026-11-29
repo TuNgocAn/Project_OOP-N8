@@ -26,8 +26,8 @@ public class DanhGiaController {
 
     @GetMapping
     public List<DanhGia> list(
-            @RequestParam(required = false) Long maChuyen,
-            @RequestParam(required = false) Long maNhaXe) {
+            @RequestParam(value = "maChuyen", required = false) Long maChuyen,
+            @RequestParam(value = "maNhaXe", required = false) Long maNhaXe) {
         if (maChuyen != null) return service.findByChuyenXe(maChuyen);
         if (maNhaXe != null) return service.findByNhaXe(maNhaXe);
         return service.findAll();

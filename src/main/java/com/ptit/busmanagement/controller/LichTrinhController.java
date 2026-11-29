@@ -19,8 +19,8 @@ public class LichTrinhController {
 
     @GetMapping
     public List<LichTrinh> list(
-            @RequestParam(required = false) String diemDi,
-            @RequestParam(required = false) String diemDen) {
+            @RequestParam(value = "diemDi", required = false) String diemDi,
+            @RequestParam(value = "diemDen", required = false) String diemDen) {
         if (diemDi != null && diemDen != null) {
             return repo.findByDiemDiContainingIgnoreCaseAndDiemDenContainingIgnoreCase(diemDi.trim(), diemDen.trim());
         }
@@ -28,7 +28,7 @@ public class LichTrinhController {
     }
 
     @GetMapping("/{id}")
-    public LichTrinh get(@PathVariable Long id) {
+    public LichTrinh get(@PathVariable("id") Long id) {
         return repo.findById(id).orElse(null);
     }
 

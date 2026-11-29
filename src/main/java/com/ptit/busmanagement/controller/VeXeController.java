@@ -19,7 +19,7 @@ public class VeXeController {
     private final VeXeService service;
 
     @GetMapping("/so-do-ghe/{maChuyen}")
-    public SoDoGheResponse getSoDoGhe(@PathVariable Long maChuyen) {
+    public SoDoGheResponse getSoDoGhe(@PathVariable("maChuyen") Long maChuyen) {
         return service.getSoDoGhe(maChuyen);
     }
 
@@ -31,17 +31,25 @@ public class VeXeController {
     }
 
     @GetMapping("/tra-cuu")
-    public List<VeXe> traCuu(@RequestParam String q) {
+    public List<VeXe> traCuu(@RequestParam("q") String q) {
         return service.traCuuVe(q);
     }
 
+    @GetMapping("/khach-hang/{maKhachHang}")
+    public List<VeXe> getByKhachHang(@PathVariable("maKhachHang") Long maKhachHang) {
+        return service.findByMaKhachHang(maKhachHang);
+    }
+
     @GetMapping
-    public List<VeXe> list(@RequestParam(required = false) Long maChuyen) {
+    public List<VeXe> list(
+            @RequestParam(value = "maChuyen", required = false) Long maChuyen,
+            @RequestParam(value = "maKhachHang", required = false) Long maKhachHang) {
+        if (maKhachHang != null) return service.findByMaKhachHang(maKhachHang);
         return maChuyen != null ? service.findByMaChuyen(maChuyen) : service.findAll();
     }
 
     @PatchMapping("/{id}/huy")
-    public ApiResponse<VeXe> huyVe(@PathVariable Long id) {
+    public ApiResponse<VeXe> huyVe(@PathVariable("id") Long id) {
         VeXe v = service.huyVe(id);
         return ApiResponse.ok("Hủy vé thành công", v);
     }

@@ -46,7 +46,7 @@ public class DataLoader implements CommandLineRunner {
 
         User uHL = User.builder()
                 .username("hoanglong")
-                .password("123456")
+                .password("0900000001")
                 .email("hoanglong@mail.vn")
                 .soDienThoai("0900000001")
                 .vaiTro("NHA_XE")
@@ -66,7 +66,7 @@ public class DataLoader implements CommandLineRunner {
 
         User uPT = User.builder()
                 .username("phuongtrang")
-                .password("123456")
+                .password("0900000002")
                 .email("pt@mail.vn")
                 .soDienThoai("0900000002")
                 .vaiTro("NHA_XE")
@@ -97,9 +97,12 @@ public class DataLoader implements CommandLineRunner {
         KhachHang kh = KhachHang.builder()
                 .maUser(uKH.getMaUser())
                 .hoTen("Nguyễn Văn An")
+                .soDienThoai("0987654321")
+                .email("nguyenvana@gmail.com")
                 .diaChi("Hà Nội")
                 .ngaySinh(LocalDate.of(2000, 5, 20))
                 .cccd("001200001234")
+                .changDuongMongMuon("Hà Nội - Hải Phòng")
                 .build();
         khachHangRepo.save(kh);
 
@@ -107,6 +110,7 @@ public class DataLoader implements CommandLineRunner {
         Xe xe1 = Xe.builder()
                 .bienSo("29B-12345")
                 .loaiXe("Giường nằm 40 chỗ")
+                .hangXe("Thaco Mobihome")
                 .soCho(40)
                 .maNhaXe(nxHL.getMaUser())
                 .trangThai(TrangThaiXe.CON_O_BEN)
@@ -116,6 +120,7 @@ public class DataLoader implements CommandLineRunner {
         Xe xe2 = Xe.builder()
                 .bienSo("29B-22222")
                 .loaiXe("Limousine 22 chỗ")
+                .hangXe("Hyundai Universe")
                 .soCho(22)
                 .maNhaXe(nxHL.getMaUser())
                 .trangThai(TrangThaiXe.XE_DI)
@@ -125,6 +130,7 @@ public class DataLoader implements CommandLineRunner {
         Xe xe3 = Xe.builder()
                 .bienSo("51B-33333")
                 .loaiXe("Ghế ngồi 45 chỗ")
+                .hangXe("Samco Felix")
                 .soCho(45)
                 .maNhaXe(nxPT.getMaUser())
                 .trangThai(TrangThaiXe.XE_DEN)
@@ -134,6 +140,7 @@ public class DataLoader implements CommandLineRunner {
         Xe xe4 = Xe.builder()
                 .bienSo("51B-44444")
                 .loaiXe("Limousine 9 chỗ VIP")
+                .hangXe("Ford Transit DCar VIP")
                 .soCho(9)
                 .maNhaXe(nxPT.getMaUser())
                 .trangThai(TrangThaiXe.CON_O_BEN)
@@ -143,6 +150,7 @@ public class DataLoader implements CommandLineRunner {
         Xe xe5 = Xe.builder()
                 .bienSo("29B-88888")
                 .loaiXe("Giường nằm 34 chỗ")
+                .hangXe("Tracomeco Global")
                 .soCho(34)
                 .maNhaXe(nxHL.getMaUser())
                 .trangThai(TrangThaiXe.BAO_TRI)
@@ -274,6 +282,7 @@ public class DataLoader implements CommandLineRunner {
                 .maTuyen(t1.getMaTuyen())
                 .khoiHanh(today.withHour(8).withMinute(0).withSecond(0))
                 .duKienDen(today.withHour(10).withMinute(0).withSecond(0))
+                .thoiGianDiChuyenPhut(120)
                 .giaVe(150000L)
                 .trangThai(TrangThaiChuyenXe.DANG_CHAY)
                 .build();
@@ -286,6 +295,7 @@ public class DataLoader implements CommandLineRunner {
                 .maTuyen(t2.getMaTuyen())
                 .khoiHanh(today.withHour(14).withMinute(30).withSecond(0))
                 .duKienDen(today.withHour(20).withMinute(0).withSecond(0))
+                .thoiGianDiChuyenPhut(330)
                 .giaVe(320000L)
                 .trangThai(TrangThaiChuyenXe.SAP_KHOI_HANH)
                 .build();
@@ -298,6 +308,7 @@ public class DataLoader implements CommandLineRunner {
                 .maTuyen(t4.getMaTuyen())
                 .khoiHanh(today.plusDays(1).withHour(7).withMinute(0).withSecond(0))
                 .duKienDen(today.plusDays(1).withHour(13).withMinute(0).withSecond(0))
+                .thoiGianDiChuyenPhut(360)
                 .giaVe(290000L)
                 .trangThai(TrangThaiChuyenXe.SAP_KHOI_HANH)
                 .build();
@@ -310,6 +321,7 @@ public class DataLoader implements CommandLineRunner {
                 .maTuyen(t5.getMaTuyen())
                 .khoiHanh(today.minusDays(1).withHour(9).withMinute(0).withSecond(0))
                 .duKienDen(today.minusDays(1).withHour(12).withMinute(0).withSecond(0))
+                .thoiGianDiChuyenPhut(180)
                 .giaVe(180000L)
                 .trangThai(TrangThaiChuyenXe.HOAN_THANH)
                 .build();

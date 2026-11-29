@@ -23,24 +23,24 @@ public class TuyenXeController {
 
     @GetMapping
     public List<TuyenXe> list(
-            @RequestParam(required = false) String diemDi,
-            @RequestParam(required = false) String diemDen) {
+            @RequestParam(value = "diemDi", required = false) String diemDi,
+            @RequestParam(value = "diemDen", required = false) String diemDen) {
         return service.search(diemDi, diemDen);
     }
 
     @GetMapping("/{id}")
-    public TuyenXe get(@PathVariable Long id) {
+    public TuyenXe get(@PathVariable("id") Long id) {
         return service.get(id);
     }
 
     @PutMapping("/{id}")
-    public TuyenXe update(@PathVariable Long id, @Valid @RequestBody TuyenXeRequest r) {
+    public TuyenXe update(@PathVariable("id") Long id, @Valid @RequestBody TuyenXeRequest r) {
         return service.update(id, r);
     }
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void delete(@PathVariable Long id) {
+    public void delete(@PathVariable("id") Long id) {
         service.delete(id);
     }
 }

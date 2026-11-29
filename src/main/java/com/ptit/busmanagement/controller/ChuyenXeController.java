@@ -27,31 +27,31 @@ public class ChuyenXeController {
 
     @GetMapping
     public List<ChuyenXe> list(
-            @RequestParam(required = false) Long maNhaXe,
-            @RequestParam(required = false) TrangThaiChuyenXe trangThai) {
+            @RequestParam(value = "maNhaXe", required = false) Long maNhaXe,
+            @RequestParam(value = "trangThai", required = false) TrangThaiChuyenXe trangThai) {
         return service.findAll(maNhaXe, trangThai);
     }
 
     @GetMapping("/search")
     public List<ChuyenXe> search(
-            @RequestParam(required = false) String diemDi,
-            @RequestParam(required = false) String diemDen,
-            @RequestParam(required = false) @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate ngayDi) {
+            @RequestParam(value = "diemDi", required = false) String diemDi,
+            @RequestParam(value = "diemDen", required = false) String diemDen,
+            @RequestParam(value = "ngayDi", required = false) @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate ngayDi) {
         return service.search(diemDi, diemDen, ngayDi);
     }
 
     @GetMapping("/{id}")
-    public ChuyenXe get(@PathVariable Long id) {
+    public ChuyenXe get(@PathVariable("id") Long id) {
         return service.get(id);
     }
 
     @PutMapping("/{id}")
-    public ChuyenXe update(@PathVariable Long id, @Valid @RequestBody ChuyenXeRequest r) {
+    public ChuyenXe update(@PathVariable("id") Long id, @Valid @RequestBody ChuyenXeRequest r) {
         return service.update(id, r);
     }
 
     @PatchMapping("/{id}/trang-thai")
-    public ChuyenXe updateTrangThai(@PathVariable Long id, @RequestBody Map<String, String> body) {
+    public ChuyenXe updateTrangThai(@PathVariable("id") Long id, @RequestBody Map<String, String> body) {
         String ttStr = body.get("trangThai");
         TrangThaiChuyenXe tt = TrangThaiChuyenXe.valueOf(ttStr);
         return service.updateTrangThai(id, tt);
@@ -59,7 +59,7 @@ public class ChuyenXeController {
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void delete(@PathVariable Long id) {
+    public void delete(@PathVariable("id") Long id) {
         service.delete(id);
     }
 }

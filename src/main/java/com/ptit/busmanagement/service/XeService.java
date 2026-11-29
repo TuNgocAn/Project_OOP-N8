@@ -103,6 +103,7 @@ public class XeService {
     private void apply(Xe x, XeRequest r) {
         x.setBienSo(r.bienSo().trim().toUpperCase());
         x.setLoaiXe(r.loaiXe().trim());
+        x.setHangXe(r.hangXe() != null && !r.hangXe().isBlank() ? r.hangXe().trim() : "Thaco");
         x.setSoCho(r.soCho());
         x.setMaNhaXe(r.maNhaXe());
         if (r.trangThai() != null) {

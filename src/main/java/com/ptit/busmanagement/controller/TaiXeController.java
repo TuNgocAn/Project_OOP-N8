@@ -25,30 +25,30 @@ public class TaiXeController {
 
     @GetMapping
     public List<TaiXe> list(
-            @RequestParam(required = false) Long maNhaXe,
-            @RequestParam(required = false) TrangThaiTaiXe trangThai,
-            @RequestParam(required = false) String q) {
+            @RequestParam(value = "maNhaXe", required = false) Long maNhaXe,
+            @RequestParam(value = "trangThai", required = false) TrangThaiTaiXe trangThai,
+            @RequestParam(value = "q", required = false) String q) {
         return service.find(maNhaXe, trangThai, q);
     }
 
     @GetMapping("/{id}")
-    public TaiXe get(@PathVariable Long id) {
+    public TaiXe get(@PathVariable("id") Long id) {
         return service.get(id);
     }
 
     @PutMapping("/{id}")
-    public TaiXe update(@PathVariable Long id, @Valid @RequestBody TaiXeRequest r) {
+    public TaiXe update(@PathVariable("id") Long id, @Valid @RequestBody TaiXeRequest r) {
         return service.update(id, r);
     }
 
     @PatchMapping("/{id}/trang-thai")
-    public TaiXe updateTrangThai(@PathVariable Long id, @Valid @RequestBody TaiXeTrangThaiRequest r) {
+    public TaiXe updateTrangThai(@PathVariable("id") Long id, @Valid @RequestBody TaiXeTrangThaiRequest r) {
         return service.updateTrangThai(id, r.trangThai());
     }
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void delete(@PathVariable Long id) {
+    public void delete(@PathVariable("id") Long id) {
         service.delete(id);
     }
 }

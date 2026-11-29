@@ -8,7 +8,7 @@ import java.time.LocalDate;
 
 /**
  * Lớp KhachHang (Mục 4 & 7):
- * Kế thừa User, quản lý thông tin và nhu cầu tra cứu của khách hàng.
+ * Kế thừa User, quản lý thông tin cá nhân và chặng đường mong muốn của khách hàng.
  */
 @Getter
 @Setter
@@ -19,4 +19,5 @@ public class KhachHang extends User {
     private String diaChi;
     private LocalDate ngaySinh;
     private String cccd;
+    private String changDuongMongMuon;
 }

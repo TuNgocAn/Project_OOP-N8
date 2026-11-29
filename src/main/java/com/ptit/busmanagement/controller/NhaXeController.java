@@ -28,24 +28,24 @@ public class NhaXeController {
     }
 
     @GetMapping("/{id}")
-    public NhaXe get(@PathVariable Long id) {
+    public NhaXe get(@PathVariable("id") Long id) {
         return service.get(id);
     }
 
     @PutMapping("/{id}")
-    public NhaXe update(@PathVariable Long id, @Valid @RequestBody NhaXeRequest r) {
+    public NhaXe update(@PathVariable("id") Long id, @Valid @RequestBody NhaXeRequest r) {
         return service.update(id, r);
     }
 
     @PatchMapping("/{id}/status")
-    public NhaXe updateStatus(@PathVariable Long id, @RequestBody Map<String, String> body) {
+    public NhaXe updateStatus(@PathVariable("id") Long id, @RequestBody Map<String, String> body) {
         String status = body.getOrDefault("status", "HOAT_DONG");
         return service.updateStatus(id, status);
     }
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void delete(@PathVariable Long id) {
+    public void delete(@PathVariable("id") Long id) {
         service.delete(id);
     }
 }

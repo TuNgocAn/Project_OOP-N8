@@ -21,12 +21,12 @@ INSERT INTO khach_hang (ma_user, ho_ten, dia_chi, ngay_sinh, cccd) VALUES
 (4, 'Nguyễn Văn An', 'Hà Nội', '2000-05-20', '001200001234');
 
 -- 4. XE
-INSERT INTO xe (ma_xe, bien_so, loai_xe, so_cho, trang_thai, ma_nha_xe) VALUES
-(1, '29B-12345', 'Giường nằm 40 chỗ', 40, 'CON_O_BEN', 2),
-(2, '29B-22222', 'Limousine 22 chỗ', 22, 'XE_DI', 2),
-(3, '51B-33333', 'Ghế ngồi 45 chỗ', 45, 'XE_DEN', 3),
-(4, '51B-44444', 'Limousine 9 chỗ VIP', 9, 'CON_O_BEN', 3),
-(5, '29B-88888', 'Giường nằm 34 chỗ', 34, 'BAO_TRI', 2);
+INSERT INTO xe (ma_xe, bien_so, loai_xe, hang_xe, so_cho, trang_thai, ma_nha_xe) VALUES
+(1, '29B-12345', 'Giường nằm 40 chỗ', 'Thaco Mobihome', 40, 'CON_O_BEN', 2),
+(2, '29B-22222', 'Limousine 22 chỗ', 'Hyundai Universe', 22, 'XE_DI', 2),
+(3, '51B-33333', 'Ghế ngồi 45 chỗ', 'Samco Felix', 45, 'XE_DEN', 3),
+(4, '51B-44444', 'Limousine 9 chỗ VIP', 'Ford Transit DCar VIP', 9, 'CON_O_BEN', 3),
+(5, '29B-88888', 'Giường nằm 34 chỗ', 'Tracomeco Global', 34, 'BAO_TRI', 2);
 
 -- 5. TAI_XE
 INSERT INTO tai_xe (ma_tai_xe, ho_ten, so_dien_thoai, so_gplx, loai_bang, trang_thai, ma_nha_xe) VALUES

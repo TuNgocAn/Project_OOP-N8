@@ -33,6 +33,10 @@ public class ChuyenXe {
 
     private LocalDateTime duKienDen;
 
+    /** Quản lý thời gian di chuyển của từng xe (phút) */
+    @Column
+    private Integer thoiGianDiChuyenPhut;
+
     @Column(nullable = false)
     private Long giaVe;
 
@@ -50,10 +54,16 @@ public class ChuyenXe {
     private String loaiXe;
 
     @Transient
+    private String hangXe;
+
+    @Transient
     private Integer soCho;
 
     @Transient
     private String tenTaiXe;
+
+    @Transient
+    private String sdtTaiXe;
 
     @Transient
     private String tenTuyen;

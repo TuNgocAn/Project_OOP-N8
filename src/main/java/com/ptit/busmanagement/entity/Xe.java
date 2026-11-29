@@ -21,6 +21,9 @@ public class Xe {
     @Column(nullable = false, length = 50)
     private String loaiXe;
 
+    @Column(length = 50)
+    private String hangXe;
+
     @Column(nullable = false)
     private Integer soCho;
 

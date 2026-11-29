@@ -4,10 +4,12 @@ import com.ptit.busmanagement.dto.request.ChuyenXeRequest;
 import com.ptit.busmanagement.entity.*;
 import com.ptit.busmanagement.exception.ConflictException;
 import com.ptit.busmanagement.exception.NotFoundException;
+import com.ptit.busmanagement.exception.ValidationException;
 import com.ptit.busmanagement.repository.*;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import java.time.Duration;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
@@ -32,34 +34,39 @@ public class ChuyenXeService {
             throw new ConflictException("Xe " + xe.getBienSo() + " không thuộc sở hữu của nhà xe này");
         }
 
-        TaiXe taiXe = taiXeRepo.findById(r.maTaiXe())
-                .orElseThrow(() -> new NotFoundException("Không tìm thấy tài xế ID: " + r.maTaiXe()));
-        if (!taiXe.getMaNhaXe().equals(r.maNhaXe())) {
-            throw new ConflictException("Tài xế " + taiXe.getHoTen() + " không thuộc nhà xe này");
-        }
+        // 1. Quản lý tài xế cho chuyến xe: hỗ trợ chọn sẵn hoặc thêm trực tiếp cho chuyến
+        TaiXe taiXe = resolveTaiXe(r);
 
-        TuyenXe tuyen = tuyenXeRepo.findById(r.maTuyen())
-                .orElseThrow(() -> new NotFoundException("Không tìm thấy tuyến đường ID: " + r.maTuyen()));
+        // 2. Tuyến xe: hỗ trợ chọn sẵn hoặc nhập trực tiếp điểm đi - điểm đến
+        TuyenXe tuyen = resolveTuyenXe(r);
+
+        // 3. Quản lý thời gian di chuyển của từng xe
+        Integer tgPhut = r.thoiGianDiChuyenPhut();
+        if (tgPhut == null && tuyen.getThoiGianDuKienPhut() != null) {
+            tgPhut = tuyen.getThoiGianDuKienPhut();
+        }
+        if (tgPhut == null) tgPhut = 120; // Mặc định 2 tiếng
 
         LocalDateTime duKienDen = r.duKienDen();
-        if (duKienDen == null && tuyen.getThoiGianDuKienPhut() != null) {
-            duKienDen = r.khoiHanh().plusMinutes(tuyen.getThoiGianDuKienPhut());
+        if (duKienDen == null) {
+            duKienDen = r.khoiHanh().plusMinutes(tgPhut);
         }
 
         ChuyenXe cx = ChuyenXe.builder()
                 .maNhaXe(r.maNhaXe())
                 .maXe(r.maXe())
-                .maTaiXe(r.maTaiXe())
-                .maTuyen(r.maTuyen())
+                .maTaiXe(taiXe.getMaTaiXe())
+                .maTuyen(tuyen.getMaTuyen())
                 .khoiHanh(r.khoiHanh())
                 .duKienDen(duKienDen)
+                .thoiGianDiChuyenPhut(tgPhut)
                 .giaVe(r.giaVe())
                 .trangThai(r.trangThai() != null ? r.trangThai() : TrangThaiChuyenXe.SAP_KHOI_HANH)
                 .build();
 
         cx = repo.save(cx);
 
-        // Cập nhật trạng thái tài xế sang ĐANG_LAI nếu chuyến xe đang chạy
+        // Cập nhật trạng thái xe và tài xế nếu chuyến xe đang chạy
         if (cx.getTrangThai() == TrangThaiChuyenXe.DANG_CHAY) {
             taiXe.setTrangThai(TrangThaiTaiXe.DANG_LAI);
             xe.setTrangThai(TrangThaiXe.XE_DI);
@@ -81,6 +88,13 @@ public class ChuyenXeService {
     }
 
     @Transactional(readOnly = true)
+    public List<ChuyenXe> findByMaXe(Long maXe) {
+        List<ChuyenXe> list = repo.findByMaXe(maXe);
+        list.forEach(this::populate);
+        return list;
+    }
+
+    @Transactional(readOnly = true)
     public ChuyenXe get(Long id) {
         ChuyenXe cx = repo.findById(id).orElseThrow(() -> new NotFoundException("Không tìm thấy chuyến xe ID: " + id));
         return populate(cx);
@@ -89,12 +103,28 @@ public class ChuyenXeService {
     public ChuyenXe update(Long id, ChuyenXeRequest r) {
         ChuyenXe cx = repo.findById(id).orElseThrow(() -> new NotFoundException("Không tìm thấy chuyến xe ID: " + id));
         checkNhaXe(r.maNhaXe());
+
+        TaiXe taiXe = resolveTaiXe(r);
+        TuyenXe tuyen = resolveTuyenXe(r);
+
+        Integer tgPhut = r.thoiGianDiChuyenPhut();
+        if (tgPhut == null && tuyen.getThoiGianDuKienPhut() != null) {
+            tgPhut = tuyen.getThoiGianDuKienPhut();
+        }
+        if (tgPhut == null) tgPhut = 120;
+
+        LocalDateTime duKienDen = r.duKienDen();
+        if (duKienDen == null) {
+            duKienDen = r.khoiHanh().plusMinutes(tgPhut);
+        }
+
         cx.setMaNhaXe(r.maNhaXe());
         cx.setMaXe(r.maXe());
-        cx.setMaTaiXe(r.maTaiXe());
-        cx.setMaTuyen(r.maTuyen());
+        cx.setMaTaiXe(taiXe.getMaTaiXe());
+        cx.setMaTuyen(tuyen.getMaTuyen());
         cx.setKhoiHanh(r.khoiHanh());
-        cx.setDuKienDen(r.duKienDen());
+        cx.setDuKienDen(duKienDen);
+        cx.setThoiGianDiChuyenPhut(tgPhut);
         cx.setGiaVe(r.giaVe());
         if (r.trangThai() != null) {
             cx.setTrangThai(r.trangThai());
@@ -156,19 +186,96 @@ public class ChuyenXeService {
         xeRepo.findById(cx.getMaXe()).ifPresent(x -> {
             cx.setBienSoXe(x.getBienSo());
             cx.setLoaiXe(x.getLoaiXe());
+            cx.setHangXe(x.getHangXe());
             cx.setSoCho(x.getSoCho());
         });
-        taiXeRepo.findById(cx.getMaTaiXe()).ifPresent(t -> cx.setTenTaiXe(t.getHoTen()));
+        taiXeRepo.findById(cx.getMaTaiXe()).ifPresent(t -> {
+            cx.setTenTaiXe(t.getHoTen());
+            cx.setSdtTaiXe(t.getSoDienThoai());
+        });
         tuyenXeRepo.findById(cx.getMaTuyen()).ifPresent(t -> {
             cx.setTenTuyen(t.getTenTuyen());
             cx.setDiemDi(t.getDiemDi());
             cx.setDiemDen(t.getDiemDen());
         });
 
+        // Tính thời gian di chuyển nếu chưa lưu
+        if (cx.getThoiGianDiChuyenPhut() == null && cx.getKhoiHanh() != null && cx.getDuKienDen() != null) {
+            long minutes = Duration.between(cx.getKhoiHanh(), cx.getDuKienDen()).toMinutes();
+            cx.setThoiGianDiChuyenPhut((int) Math.max(0, minutes));
+        }
+
         int soCho = cx.getSoCho() != null ? cx.getSoCho() : 40;
         int daDat = veXeRepo.findByMaChuyenAndTrangThai(cx.getMaChuyen(), TrangThaiVe.DA_DAT).size();
         cx.setSoGheTrong(Math.max(0, soCho - daDat));
         return cx;
+    }
+
+    private TaiXe resolveTaiXe(ChuyenXeRequest r) {
+        if (r.maTaiXe() != null) {
+            TaiXe taiXe = taiXeRepo.findById(r.maTaiXe())
+                    .orElseThrow(() -> new NotFoundException("Không tìm thấy tài xế ID: " + r.maTaiXe()));
+            if (!taiXe.getMaNhaXe().equals(r.maNhaXe())) {
+                throw new ConflictException("Tài xế " + taiXe.getHoTen() + " không thuộc nhà xe này");
+            }
+            return taiXe;
+        } else if (r.tenTaiXe() != null && !r.tenTaiXe().isBlank()) {
+            String ten = r.tenTaiXe().trim();
+            String sdt = r.sdtTaiXe() != null && !r.sdtTaiXe().isBlank() ? r.sdtTaiXe().trim() : "090" + (System.currentTimeMillis() % 10000000);
+            return taiXeRepo.findByMaNhaXe(r.maNhaXe()).stream()
+                    .filter(t -> t.getHoTen().equalsIgnoreCase(ten))
+                    .findFirst()
+                    .orElseGet(() -> taiXeRepo.save(TaiXe.builder()
+                            .hoTen(ten)
+                            .soDienThoai(sdt)
+                            .soGPLX("GPLX-" + (System.currentTimeMillis() % 100000))
+                            .loaiBang("D")
+                            .maNhaXe(r.maNhaXe())
+                            .trangThai(TrangThaiTaiXe.RANH)
+                            .build()));
+        } else {
+            // Lấy tài xế rảnh đầu tiên của nhà xe
+            List<TaiXe> list = taiXeRepo.findByMaNhaXe(r.maNhaXe());
+            if (!list.isEmpty()) return list.get(0);
+            return taiXeRepo.save(TaiXe.builder()
+                    .hoTen("Tài xế Chuyến")
+                    .soDienThoai("0901234567")
+                    .soGPLX("GPLX-" + (System.currentTimeMillis() % 100000))
+                    .loaiBang("E")
+                    .maNhaXe(r.maNhaXe())
+                    .trangThai(TrangThaiTaiXe.RANH)
+                    .build());
+        }
+    }
+
+    private TuyenXe resolveTuyenXe(ChuyenXeRequest r) {
+        if (r.maTuyen() != null) {
+            return tuyenXeRepo.findById(r.maTuyen())
+                    .orElseThrow(() -> new NotFoundException("Không tìm thấy tuyến đường ID: " + r.maTuyen()));
+        } else if (r.diemDi() != null && r.diemDen() != null) {
+            String dd = r.diemDi().trim();
+            String de = r.diemDen().trim();
+            return tuyenXeRepo.findAll().stream()
+                    .filter(t -> t.getDiemDi().equalsIgnoreCase(dd) && t.getDiemDen().equalsIgnoreCase(de))
+                    .findFirst()
+                    .orElseGet(() -> tuyenXeRepo.save(TuyenXe.builder()
+                            .tenTuyen(dd + " - " + de)
+                            .diemDi(dd)
+                            .diemDen(de)
+                            .thoiGianDuKienPhut(r.thoiGianDiChuyenPhut() != null ? r.thoiGianDiChuyenPhut() : 120)
+                            .khoangCachKm(120.0)
+                            .build()));
+        } else {
+            List<TuyenXe> list = tuyenXeRepo.findAll();
+            if (!list.isEmpty()) return list.get(0);
+            return tuyenXeRepo.save(TuyenXe.builder()
+                    .tenTuyen("Hà Nội - Hải Phòng")
+                    .diemDi("Hà Nội")
+                    .diemDen("Hải Phòng")
+                    .thoiGianDuKienPhut(120)
+                    .khoangCachKm(120.0)
+                    .build());
+        }
     }
 
     private void checkNhaXe(Long maNhaXe) {

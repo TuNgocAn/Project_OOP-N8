@@ -93,11 +93,13 @@ public class VeXeService {
         if (keyword == null || keyword.isBlank()) return Collections.emptyList();
         String kw = keyword.trim();
         List<VeXe> res = new ArrayList<>();
-        repo.findByMaVeCode(kw).ifPresent(res::add);
+        repo.findByMaVeCode(kw).ifPresent(v -> {
+            if (v.getTrangThai() == TrangThaiVe.DA_DAT) res.add(v);
+        });
 
         List<VeXe> byPhone = repo.findBySoDienThoai(kw);
         for (VeXe v : byPhone) {
-            if (res.stream().noneMatch(x -> x.getMaVe().equals(v.getMaVe()))) {
+            if (v.getTrangThai() == TrangThaiVe.DA_DAT && res.stream().noneMatch(x -> x.getMaVe().equals(v.getMaVe()))) {
                 res.add(v);
             }
         }
@@ -106,25 +108,45 @@ public class VeXeService {
         return res;
     }
 
+    @Transactional
     public VeXe huyVe(Long maVe) {
         VeXe v = repo.findById(maVe).orElseThrow(() -> new NotFoundException("Không tìm thấy vé ID: " + maVe));
         if (v.getTrangThai() == TrangThaiVe.DA_HUY) {
             throw new ConflictException("Vé này đã được hủy trước đó");
         }
         v.setTrangThai(TrangThaiVe.DA_HUY);
+        chuyenXeRepo.findById(v.getMaChuyen()).ifPresent(cx -> {
+            if (cx.getSoGheTrong() != null) {
+                cx.setSoGheTrong(cx.getSoGheTrong() + 1);
+                chuyenXeRepo.save(cx);
+            }
+        });
         return repo.save(v);
     }
 
     @Transactional(readOnly = true)
+    public List<VeXe> findByMaKhachHang(Long maKhachHang) {
+        List<VeXe> list = repo.findByMaKhachHang(maKhachHang).stream()
+                .filter(v -> v.getTrangThai() == TrangThaiVe.DA_DAT)
+                .collect(Collectors.toList());
+        list.forEach(v -> chuyenXeRepo.findById(v.getMaChuyen()).ifPresent(c -> v.setChuyenXe(chuyenXeService.populate(c))));
+        return list;
+    }
+
+    @Transactional(readOnly = true)
     public List<VeXe> findByMaChuyen(Long maChuyen) {
-        List<VeXe> list = repo.findByMaChuyen(maChuyen);
+        List<VeXe> list = repo.findByMaChuyen(maChuyen).stream()
+                .filter(v -> v.getTrangThai() == TrangThaiVe.DA_DAT)
+                .collect(Collectors.toList());
         list.forEach(v -> chuyenXeRepo.findById(v.getMaChuyen()).ifPresent(c -> v.setChuyenXe(chuyenXeService.populate(c))));
         return list;
     }
 
     @Transactional(readOnly = true)
     public List<VeXe> findAll() {
-        List<VeXe> list = repo.findAll();
+        List<VeXe> list = repo.findAll().stream()
+                .filter(v -> v.getTrangThai() == TrangThaiVe.DA_DAT)
+                .collect(Collectors.toList());
         list.forEach(v -> chuyenXeRepo.findById(v.getMaChuyen()).ifPresent(c -> v.setChuyenXe(chuyenXeService.populate(c))));
         return list;
     }

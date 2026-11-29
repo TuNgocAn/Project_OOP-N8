@@ -42,9 +42,12 @@ CREATE TABLE nha_xe (
 CREATE TABLE khach_hang (
     ma_user BIGINT PRIMARY KEY,
     ho_ten VARCHAR(100) NOT NULL,
+    so_dien_thoai VARCHAR(20),
+    email VARCHAR(100),
     dia_chi VARCHAR(255),
     ngay_sinh DATE,
     cccd VARCHAR(20),
+    chang_duong_mong_muon VARCHAR(150),
     FOREIGN KEY (ma_user) REFERENCES users(ma_user) ON DELETE CASCADE
 );
 
@@ -53,6 +56,7 @@ CREATE TABLE xe (
     ma_xe BIGINT AUTO_INCREMENT PRIMARY KEY,
     bien_so VARCHAR(20) NOT NULL UNIQUE,
     loai_xe VARCHAR(50) NOT NULL,
+    hang_xe VARCHAR(50) DEFAULT 'Thaco',
     so_cho INT NOT NULL,
     trang_thai VARCHAR(20) NOT NULL DEFAULT 'CON_O_BEN', -- CON_O_BEN, XE_DEN, XE_DI, BAO_TRI
     ma_nha_xe BIGINT NOT NULL,
@@ -90,6 +94,7 @@ CREATE TABLE chuyen_xe (
     ma_tuyen BIGINT NOT NULL,
     khoi_hanh DATETIME NOT NULL,
     du_kien_den DATETIME,
+    thoi_gian_di_chuyen_phut INT DEFAULT 120,
     gia_ve BIGINT NOT NULL,
     trang_thai VARCHAR(20) NOT NULL DEFAULT 'SAP_KHOI_HANH', -- SAP_KHOI_HANH, DANG_CHAY, HOAN_THANH, DA_HUY
     FOREIGN KEY (ma_nha_xe) REFERENCES nha_xe(ma_user),

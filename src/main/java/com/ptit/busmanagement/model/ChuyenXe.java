@@ -9,13 +9,7 @@ import java.time.LocalDateTime;
 
 /**
  * Lớp ChuyenXe (Mục 4, 5 & 7):
- * Đối tượng trung tâm của hệ thống:
- * - Mã chuyến
- * - Điểm đi, điểm đến (thông qua LichTrinh)
- * - Giờ/ngày khởi hành, giờ/ngày dự kiến đến
- * - Giá vé
- * - Xe thực hiện chuyến
- * - Tài xế phụ trách
+ * Quản lý thông tin chuyến xe, xe, tài xế theo chuyến và thời gian di chuyển.
  */
 @Getter
 @Setter
@@ -30,6 +24,7 @@ public class ChuyenXe {
     private LichTrinh lichTrinh;
     private LocalDateTime khoiHanh;
     private LocalDateTime duKienDen;
+    private Integer thoiGianDiChuyenPhut;
     private Long giaVe;
     private TrangThaiChuyenXe trangThai;
     private Xe xeThucHien;
