@@ -20,7 +20,7 @@ public class TaiXe {
 
     private String soDienThoai;
 
-    @Column(nullable = false, unique = true, length = 30)
+    @Column(name = "so_gplx", nullable = false, unique = true, length = 30)
     private String soGPLX;
 
     private String loaiBang;
